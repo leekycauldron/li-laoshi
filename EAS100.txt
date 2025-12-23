@@ -1,0 +1,235 @@
+#separator:tab
+#html:true
+#tags column:3
+你	nǐ / you	L2
+早	zǎo / morning, early	L2
+老	lǎo / Old, respected	L2
+师	shī / Teacher	L2
+老师	lǎoshī / Professor	L2
+您	nín / you (polite)	L2
+好	hǎo / good	L2
+林笛	Lín Dí (Female name)	L2
+李丽莉	Lǐ Lìlì (Female name)	L2
+史老师	Shì&nbsp;lǎoshī / Professor Shi	L2
+小姐	xiǎo jiě / miss	L2
+太太	tài tai / madam, Mrs, wife	L2
+早上好	zǎoshang hǎo / Good Morning	L2
+先生	xiānsheng / Mr, Sir, Husband	L2
+晚安	wǎn ān / Good night	L2
+早安	zǎo ān / Good Morning (Formal)	L2
+阿姨	āyí / auntie (mother’s sister)	L3
+爸爸	bàba / dad	L3
+妈妈	māma / mom	L3
+吗	ma / interrogative particle	L3
+我	wǒ / I, me	L3
+很	hěn / very	L3
+爷爷	yéye / grandpa (father’s father)	L3
+奶奶	nǎinai / grandma (father’s mother)	L3
+呢	ne	L3
+他们	tāmen / they, them	L3
+他	tā / he, him	L3
+她	tā / she, her	L3
+们	men / plural suffix for pronouns	L3
+也	yě / also, too	L3
+叔叔	shūshu / uncle (father’s younger brother)	L3
+再见	zàijiàn / goodbye; farewell; see you again	L3
+再	zài / again	L3
+见	jiàn / to see; to meet	L3
+胡阿姨	Hú Āyí / Auntie Hu	L3
+吴文德	Wú Wéndé / a male’s name	L3
+李叔叔	Lǐ Shūshu / Uncle Li	L3
+父亲	fùqin / father	L3
+母亲	mǔqin / mother	L3
+父母	fùmǔ / parents	L3
+哥哥	gēge / elder brother	L5
+弟弟	dìdi / younger brother	L3
+姐姐	jiějie / elder sister	L3
+妹妹	mèimei / younger sister	L3
+兄弟姐妹	xiōngdì jiěmèi / siblings	L3
+怎么 样	zěnmeyàng / how	L4
+还	hái / still	L6
+还好	hái hǎo / OK — not very good, but not very bad either	L4
+累	lèi / tired	L4
+学习	xuéxí / study; to study	L4
+太	tài / too, extremely	L4
+忙	máng / busy	L4
+紧张	jǐnzhāng / tense, stressed, stressful	L4
+大家	dàjiā / everybody	L4
+家	jiā / family, home	L4
+都	dōu / all, both	L4
+不	bù / not, no	L4
+认真	rènzhēn / serious, earnest, conscientious	L4
+身体	shēntǐ / the human body; health condition	L4
+工作	gōngzuò / occupation, profession, job; to work	L4
+顺利	shùnlì / smooth (going smoothly)	L4
+但是	dànshì / but, however	L4
+高	Gāo / a surname, family name	L4
+轻松	qīngsōng / easy	L4
+健康	jiànkāng / healthy	L4
+可是	kěshì / but	L4
+好久不见	Hǎojiǔ bùjiàn! / Long time no see!	L4
+马马虎虎	mǎmǎhūhū / neither good nor bad, so-so	L4
+是啊	Shì a / You are right. (indicating agreement)	L4
+做	zuò / to do	L5
+什么	shénme / what?	L5
+这	zhè / this	L5
+是	shì / to be	L5
+那	nà / that	L5
+护士	hùshi / nurse	L5
+医生	yīshēng / medical doctor	L5
+生意	shēngyì / business	L5
+谁	shéi / who, whom	L5
+工程师	gōngchéngshī / engineer	L5
+工程	gōngchéng / engineering	L5
+的	de / possessive particle ('s)	L5
+老板	lǎobǎn / boss (colloq.)	L5
+朋友	péngyou / friend	L5
+多	duō / many, much	L5
+教授	jiàoshòu / professor	L5
+书	shū / book	L5
+搞电脑	gǎo diànnǎo / to specialize in computers	L5
+搞	gǎo / to work on, specialize in	L5
+电	diàn / electricity, electronic	L5
+脑	nǎo / brain	L5
+问题	wèntí / question, problem, issue	L5
+问	wèn / to ask, inquire	L5
+少	shǎo / few, little	L5
+高朋	Gāo Péng / a man’s name	L5
+张子倩	Zhāng Zǐqiàn / a woman’s name	L5
+张子文	Zhāng Zǐwén / a man’s name	L5
+大夫	dàifu / medical doctor	L5
+做买卖	zuò mǎimai / to do business, buy and sell	L5
+上司	shàngsi / boss	L5
+看电视	kàn diànshì / to watch TV	L5
+看电影	kàn diànyǐng / to see a movie	L5
+经理	jīnglǐ / manager	L5
+看书	kàn shū / to read, read a book	L5
+问问题	wèn wèntí / to ask a question	L5
+是吗	Shì ma / Is that true? / Really?	L5
+啊	a / used at end of sentence for emphasis	L5
+嘛	ma / used at end of sentence to indicate something is obvious	L5
+作业	zuòyè / homework, assignment	L6
+借	jiè / to borrow, to lend	L6
+一下儿	yíxiàr / one stroke; used to indicate a short period	L6
+笔记	bǐjì / notes	L6
+笔	bǐ / pen	L6
+记	jì / to record	L6
+中文课	Zhōngwén kè / Chinese class	L6
+中文	Zhōngwén / the Chinese language	L6
+课	kè / class	L6
+现在	xiànzài / now, the present time	L6
+用	yòng / to use, need	L6
+吧	ba / used to indicate suggestion or uncertainty	L6
+谢谢	Xièxie / thanks	L7
+去	qù / to go; to be going to (do sth.)	L6
+哪儿	nǎr / which place, where	L6
+休息	xiūxi / to rest, to relax	L6
+说	shuō / to speak, to say	L6
+今天	jīntiān / today	L6
+糊涂	hútú / muddle-headed, confused	L6
+难	nán / difficult, hard	L6
+来	lái / to come	L6
+教	jiāo / to teach	L6
+聪明	cōngmíng / smart, intelligent	L6
+看	kàn / to look, watch, read	L6
+意思	yìsi / meaning	L6
+考试	kǎoshì / test, exam; to take a test or exam	L6
+容易	róngyì / easy	L6
+词典	cídiǎn / dictionary	L6
+上课	shàng kè / to go to class	L6
+下课	xià kè / to get out of class	L6
+同学	tóngxué / classmate	L6
+功课	gōngkè / assignment	L6
+中文班	Zhōngwén bān / Chinese class	L6
+唉	ài / the sound of a sigh	L6
+真的	zhēn de / really?	L6
+"还（Not ""still""）"	<div><div>huán / to return (sth. to sb.)</div></div>	L6
+欢迎	huānyíng / to welcome (someone’s arrival)	L7
+常	cháng / often, frequently	L7
+请	qǐng / to politely request; to politely ask (sb. to do sth.)	L7
+进	jìn / to enter, come in	L7
+坐	zuò / to sit	L7
+茶	chá / tea	L7
+咖啡	kāfēi / coffee	L7
+客气	kèqi / acting like a guest, courteous	L7
+客人	kèrén / guest(s)	L7
+客气 (noun)	kèqi / air, atmosphere	L7
+带	dài / to carry, bring, take	L7
+这么 (那么)	zhème (nàme) / such, so this/that (+adj.)	L7
+礼物	lǐwù / gift, present	L7
+礼	lǐ / gift, present (bound form)	L7
+物	wù / object(s)	L7
+别	bié / don’t (do sth.)	L7
+喝	hē / to drink	L7
+酒	jiǔ / wine, liquor	L7
+葡萄酒	pútaojiǔ / grape wine	L7
+啤酒	píjiǔ / beer	L7
+水	shuǐ / water	L7
+白酒	báijiǔ / clear distilled liquor	L7
+还是	háishi / or (in questions)	L7
+有	yǒu / to have	L7
+没	méi / no	L7
+红	hóng / red	L7
+白	bái / white	L7
+吃	chī / to eat	L7
+水果	shuǐguǒ / fruit	L7
+果	guǒ / fruit	L7
+点心	diǎnxin / snacks, light refreshments	L7
+糖	táng / candy, sugar	L7
+日本	Rìběn / Japan	L7
+英国	Yīngguó / England	L7
+中国	Zhōngguó / China	L7
+法国	Fàguó / France	L7
+冷饮	lěngyǐn / cool drinks	L7
+汽水	qìshuǐ / soda	L7
+可口可乐	Kěkǒukělè / Coca-Cola	L7
+果汁	guǒzhī / juice	L7
+客人	kèrén / guest	L7
+饼干	bǐnggān / biscuit, cracker	L7
+吸烟	xī yān / to smoke	L7
+吃饭	chī fàn / to eat (a meal)	L7
+好喝	hǎohē / tasty drink	L7
+好吃	hǎochī / good, tasty (food)	L7
+问好	wènhǎo / to send regards	L7
+凉水	liángshuǐ / cold water	L7
+哎呀	Aiya! / expression of surprise	L7
+一点儿小意思	yìdiǎnr xiǎo yìsi / just a small token	L7
+谢谢你/您	Xièxie nǐ/nín / thank you	L7
+多谢	Duōxiè / many thanks	L7
+十分感谢	Shífēn gǎnxiè / thank you very much	L7
+不谢	Bú xiè / you’re welcome	L7
+别客气	Bié kèqi / don’t be so polite	L7
+谢(我)什么	Xiè (wǒ) shénme? / what do you need to thank me for?	L7
+(你/您)太客气	(Nǐ/nín) tài kèqi / you are too polite	L7
+不用谢	Bú yòng xiè / don’t mention it	L7
+姓名	xìngmíng - name	L8
+贵姓	guìxìng - (formal) (What is) your honorable surname?	L8
+对	duì - correct, right	L8
+叫	jiào - to call; to be called	L8
+名字	míngzi - given name	L8
+学校	xuéxiào - school	L8
+系	xì - department in an academic setting	L8
+不错	bùcuò - not bad, pretty good, just fine	L8
+哪里	nǎlǐ - where	L8
+认识	rènshi - to be acquainted with, to be familiar with	L8
+留学生	liúxuéshēng - foreign student (who is studying in a country other than his/her own)	L8
+学生	xuéshēng - student	L8
+文化	wénhuà - culture	L8
+闹笑话	nào xiàohua - to make a fool of oneself	L8
+笑	xiào - to laugh (at)	L8
+话	huà - word, speech	L8
+开玩笑	kāi wánxiào - to joke, make fun of	L8
+知道	zhīdào - to know (a fact); to know that…	L8
+经验	jīngyàn - experience	L8
+丰富	fēngfù - rich, abundant	L8
+所以	suǒyǐ - so, therefore	L8
+哪国人	nǎ guó rén - which country	L8
+好奇	hàoqí - curious, inquisitive	L8
+对不起	duìbuqǐ - I am sorry, I beg your pardon (lit., unable to “face” someone)	L8
+没关系	méi guānxi - never mind, it doesn’t matter	L8
+东亚	Dōngyà - East Asia	L8
+日语	Rìyǔ - the Japanese language	L8
+小华	Xiǎo Huá - a given name	L8
+北京	Běijīng - Beijing, the capital of China	L8
+上海	Shànghǎi - Shanghai, a large city in east China	L8
+四川	Sìchuān - Sichuan, a province in west China	L8
